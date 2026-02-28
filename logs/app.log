@@ -1,0 +1,28 @@
+﻿2026-03-01 00:05:32 | INFO | Log initialized.
+2026-03-01 00:15:24,680 | INFO | Starting AI News Dashboard run.
+2026-03-01 00:15:25,842 | ERROR | Feed request failed for Reuters World (https://feeds.reuters.com/Reuters/worldNews): HTTPSConnectionPool(host='feeds.reuters.com', port=443): Max retries exceeded with url: /Reuters/worldNews (Caused by NameResolutionError("HTTPSConnection(host='feeds.reuters.com', port=443): Failed to resolve 'feeds.reuters.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-01 00:15:26,715 | ERROR | Feed request failed for The Verge (https://www.theverge.com/rss/index.xml): 420 Client Error: X-Forbidden for url: https://www.theverge.com/rss/index.xml
+2026-03-01 00:15:26,717 | INFO | Fetched 32 raw articles, 32 after filtering, returning top 10.
+2026-03-01 00:15:26,718 | INFO | Articles ready for summarization: 10
+2026-03-01 00:15:26,719 | WARNING | GEMINI_API_KEY missing. Using fallback summarization for all articles.
+2026-03-01 00:15:26,721 | INFO | CSV export successful: D:\A-P04-AI News Dashboard\outputs\news.csv
+2026-03-01 00:15:26,759 | INFO | PDF export successful: D:\A-P04-AI News Dashboard\outputs\news_report.pdf
+2026-03-01 00:15:26,759 | INFO | Run completed successfully.
+2026-03-01 00:17:25,822 | INFO | Starting AI News Dashboard run.
+2026-03-01 00:17:27,026 | ERROR | Feed request failed for Reuters World (https://feeds.reuters.com/Reuters/worldNews): HTTPSConnectionPool(host='feeds.reuters.com', port=443): Max retries exceeded with url: /Reuters/worldNews (Caused by NameResolutionError("HTTPSConnection(host='feeds.reuters.com', port=443): Failed to resolve 'feeds.reuters.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-01 00:17:27,888 | ERROR | Feed request failed for The Verge (https://www.theverge.com/rss/index.xml): 420 Client Error: X-Forbidden for url: https://www.theverge.com/rss/index.xml
+2026-03-01 00:17:27,890 | INFO | Fetched 32 raw articles, 32 after filtering, returning top 10.
+2026-03-01 00:17:27,891 | INFO | Articles ready for summarization: 10
+2026-03-01 00:17:27,891 | WARNING | GEMINI_API_KEY missing. Using fallback summarization for all articles.
+2026-03-01 00:17:27,894 | INFO | CSV export successful: D:\A-P04-AI News Dashboard\outputs\news.csv
+2026-03-01 00:17:27,951 | INFO | PDF export successful: D:\A-P04-AI News Dashboard\outputs\news_report.pdf
+2026-03-01 00:17:27,951 | INFO | Run completed successfully.
+2026-03-01 00:18:19,493 | INFO | Starting AI News Dashboard run.
+2026-03-01 00:18:20,649 | ERROR | Feed request failed for Reuters World (https://feeds.reuters.com/Reuters/worldNews): HTTPSConnectionPool(host='feeds.reuters.com', port=443): Max retries exceeded with url: /Reuters/worldNews (Caused by NameResolutionError("HTTPSConnection(host='feeds.reuters.com', port=443): Failed to resolve 'feeds.reuters.com' ([Errno 11001] getaddrinfo failed)"))
+2026-03-01 00:18:21,503 | ERROR | Feed request failed for The Verge (https://www.theverge.com/rss/index.xml): 420 Client Error: X-Forbidden for url: https://www.theverge.com/rss/index.xml
+2026-03-01 00:18:21,504 | INFO | Fetched 32 raw articles, 32 after filtering, returning top 10.
+2026-03-01 00:18:21,504 | INFO | Articles ready for summarization: 10
+2026-03-01 00:18:21,504 | WARNING | GEMINI_API_KEY missing. Using fallback summarization for all articles.
+2026-03-01 00:18:21,507 | INFO | CSV export successful: D:\A-P04-AI News Dashboard\outputs\news.csv
+2026-03-01 00:18:21,565 | INFO | PDF export successful: D:\A-P04-AI News Dashboard\outputs\news_report.pdf
+2026-03-01 00:18:21,565 | INFO | Run completed successfully.
